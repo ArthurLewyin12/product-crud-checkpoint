@@ -1,0 +1,25 @@
+{
+  "name": "product-crud-checkpoint",
+  "version": "1.0.0",
+  "description": "Product CRUD with the same API on MongoDB (Mongoose) and MySQL (mysql2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node scripts/init-mysql.js",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4",
+    "mysql2": "^3.26.6"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.12"
+  }
+}
